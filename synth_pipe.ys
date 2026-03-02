@@ -1,0 +1,5 @@
+read_verilog alu_pipe.v
+synth -top alu_pipe
+opt
+stat
+write_verilog alu_pipe_synth.v

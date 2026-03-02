@@ -1,0 +1,5 @@
+read_verilog alu.v
+synth -top alu
+opt
+stat
+write_verilog alu_synth.v

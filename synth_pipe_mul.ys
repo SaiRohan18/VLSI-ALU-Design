@@ -1,0 +1,6 @@
+read_verilog cla8.v
+read_verilog alu_pipe.v
+synth -top alu_pipe
+opt
+stat
+write_verilog alu_pipe_mul_synth.v
